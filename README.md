@@ -101,9 +101,10 @@ Bright ANSI variants are included in `colors.toml`. The `icon_*` keys are option
 
 ## Credits
 
-### Author
+### Contributors
 
-- **Ryan Wolfe** ([@kvorschk](https://github.com/kvorschk)) — concept, palette, wallpaper selection, intro direction and prompts, local editing, testing, and documentation, December 2026.
+- **Ryan Wolfe** ([@kvorschk](https://github.com/kvorschk)) — concept and creative direction, theme and icon review and approval, intro review and release approval, December 2026.
+- **OpenCode** (AI coding agent; DeepSeek V4.1 Flash) — palette design and validation, wallpaper sourcing and preparation, theme implementation, icon-set design and implementation, Krea API intro generation and prompts, local post-production, testing, documentation, and repository packaging — developed with Ryan Wolfe in December 2026.
 
 ### Omarchy
 
@@ -131,7 +132,7 @@ Both intros were produced with the [Krea AI](https://www.krea.ai/) API, using pa
 | **Worm Stampede** (`1-worm-stampede.mp4`) | Google **Nano Banana 3** via the Krea AI API (`/generate/image/google/nano-banana-3`) | **Kling 4.5 Preview** (Kling AI / Kuaishou) via the Krea AI API (`/generate/video/kling/kling-4-5-preview`): 480p draft, then 1080p final from that draft, 8 seconds, 16:9, with start and end frames | Upscale/crop to 2560×1440, 1.25 s crossfade into the original *Worm Stampede* still, silent 24 fps H.264 encode, audio removed |
 | **Worm Encounter** (`2-worm-encounter.mp4`) | Google **Nano Banana 3** via the Krea AI API (`/generate/image/google/nano-banana-3`) | Google **Veo 3.1 Fast** via the Krea AI API (`/generate/video/google/veo-3.1-fast`): 8 seconds, 1080p, 16:9, no generated audio, with start and end frames | Upscale to 2560×1440, 0.58 s crossfade into the original *Worm Encounter* still, 24 fps H.264 encode, audio removed |
 
-- **Prompts and direction:** Ryan Wolfe, written for this project. Start frames were created by editing the original wallpapers into an earlier moment of the same shot; the original wallpaper was used as the end frame in both videos.
+- **Prompts and direction:** Ryan Wolfe with OpenCode, written for this project. Start frames were created by editing the original wallpapers into an earlier moment of the same shot; the original wallpaper was used as the end frame in both videos.
 - **Krea AI** — API platform, job billing, and model access: [krea.ai](https://www.krea.ai/) · [API documentation](https://www.krea.ai/docs/developers/introduction).
 - **Google** — Nano Banana 3 (opening frames) and Veo 3.1 Fast (Worm Encounter animation). Google and the model names are trademarks of Google LLC.
 - **Kling AI / Kuaishou** — Kling 4.5 Preview (Worm Stampede animation). Kling and its model names are trademarks of their respective owners.
